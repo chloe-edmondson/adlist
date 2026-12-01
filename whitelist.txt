@@ -59,4 +59,7 @@ links.notification.intuit.com
 
 dognzb.cr
 
+#Virgin Media o2
 newsgroup.ninja
+
+auth.virginmediao2.co.uk
