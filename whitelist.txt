@@ -63,3 +63,10 @@ dognzb.cr
 newsgroup.ninja
 
 auth.virginmediao2.co.uk
+
+#ente
+api.ente.com
+sentry-reporter.ente.com
+thumbnails.ente.com
+files.ente.com
+music.ente.com
