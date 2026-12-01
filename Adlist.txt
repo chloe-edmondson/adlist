@@ -503,3 +503,6 @@ app.adjust.com
 
 #VK / VKontakte
 vk.com/rtrg
+
+#Yandex
+appmetrica.yandex.ru
